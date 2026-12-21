@@ -234,7 +234,6 @@
   }
 }
 
-/* Unless told otherwise, keep it for smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
+/* Smooth scrolling is handled by Lenis (src/components/SmoothScroll.tsx).
+   CSS `scroll-behavior: smooth` is left off: it conflicts with Lenis and makes
+   page changes animate from the old scroll position instead of opening at the top. */

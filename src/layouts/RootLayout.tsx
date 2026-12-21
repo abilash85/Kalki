@@ -3,6 +3,7 @@ import { type ReactElement } from 'react';
 import { ScrollRestoration } from 'react-router';
 
 import HomepageSameAsJsonLd from '@/components/HomepageSameAsJsonLd';
+import SmoothScroll from '@/components/SmoothScroll';
 import Footer from '@/layouts/parts/Footer';
 import Header from '@/layouts/parts/Header';
 import Website from '@/layouts/Website';
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
       </Helmet>
       <HomepageSameAsJsonLd />
       <ScrollRestoration />
+      <SmoothScroll />
       <Header />
       {children}
       <Footer />
