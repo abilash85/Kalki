@@ -20,6 +20,8 @@ npm run build    # static site in dist/
 | Other candidate images from the Airo media library (not deployed) | `media-library/` |
 | Original Airo media registry (for reference) | `airo-media.json` |
 | Theme colours, fonts | `src/styles/globals.css`, `tailwind.config.js` |
+| Smooth (momentum) scrolling | `src/components/SmoothScroll.tsx` (Lenis) |
+| Favicons | `public/favicon.ico`, `public/favicon.png`, `public/apple-touch-icon.png` |
 
 ## Contact form (Formspree)
 
